@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Jadwal Pelajaran - Revisi Final Presisi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px 5px;
+            background-color: #fff;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px; /* Dipersempit agar proporsional */
+            text-align: center;
+        }
+
+        h2, h3 { font-size: 15px; margin: 0; text-transform: uppercase; }
+        .permendikdasmen {
+            font-size: 13px;
+            font-weight: bold;
+            font-style: italic;
+            margin: 5px 0 15px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1.5px solid black;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 4px 6px; /* Padding disesuaikan supaya tulisan muat tapi tetap sempit */
+            font-size: 11px;
+            font-weight: bold;
+            color: black;
+            text-align: center;
+            white-space: nowrap; /* Tulisan tidak pecah ke bawah */
+        }
+
+        /* WARNA UTAMA HEADER */
+        .bg-merah { background-color: #ff0000; } /* Hanya untuk WAKTU & HARI di atas */
+        .bg-biru-hari { background-color: #99ccff; } /* Nama-nama hari */
+
+        /* WARNA JAM MENGIKUTI UPACARA (ORANYE PUDAR) */
+        .bg-jam-upacara { background-color: #f3b589; } 
+
+        /* WARNA PELAJARAN SESUAI GAMBAR */
+        .ipas { background-color: #fde173; }
+        .pjok { background-color: #99ccff; }
+        .indo { background-color: #cfe3bc; }
+        .mtk { background-color: #ffcc00; }
+        .pancasila { background-color: #92d050; }
+        .istirahat { background-color: #fefd53; height: 18px !important; }
+        .paibp { background-color: #bfbfbf; }
+        .inggris { background-color: #fde9d9; }
+        .sunda { background-color: #e46c0a; }
+        .seni { background-color: #c4d79b; }
+
+        .empty { background-color: #fff; }
+
+        .footer {
+            text-align: left;
+            margin-top: 15px;
+            font-size: 12px;
+        }
+        .footer b { display: block; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>JADWAL MATA PELAJARAN</h2>
+    <h3>KELAS 4</h3>
+    <p class="permendikdasmen"><b><i>Berdasarkan Permendikdasmen No 13 Tahun 2025</b></i></p>
+
+    <table>
+        <thead>
+            <tr class="bg-merah">
+              <b><i><th rowspan="2">WAKTU</th></b></i>
+              <b><i><th colspan="5">HARI</th></b></i>
+            </tr>
+            <tr class="bg-biru-hari">
+                <b><i><th>SENIN</th></b></i>
+                <b><i><th>SELASA</th></b></i>
+                <b><i><th>RABU</th></b></i>
+                <b><i><th>KAMIS</th></b></i>
+                <b><i><th>JUMAT</th></b></i>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="bg-jam-upacara">06.30 - 07.00</td>
+                <td class="bg-jam-upacara">UPACARA</td>
+                <td class="bg-jam-upacara">PEMBIASAAN</td>
+                <td class="bg-jam-upacara">PEMBIASAAN</td>
+                <td class="bg-jam-upacara">PEMBIASAAN</td>
+                <td class="bg-jam-upacara">PEMBIASAAN</td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">07.00 - 07.35</td>
+                <td class="ipas">IPAS</td>
+                <td class="pjok">PJOK</td>
+                <td class="indo">B. INDONESIA</td>
+                <td class="mtk">MATEMATIKA</td>
+                <td class="indo">B. INDONESIA</td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">07.35 - 08.10</td>
+                <td class="ipas">IPAS</td>
+                <td class="pjok">PJOK</td>
+                <td class="indo">B. INDONESIA</td>
+                <td class="mtk">MATEMATIKA</td>
+                <td class="indo">B. INDONESIA</td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">08.10 - 08.45</td>
+                <td class="ipas">IPAS</td>
+                <td class="pjok">PJOK</td>
+                <td class="indo">B. INDONESIA</td>
+                <td class="mtk">MATEMATIKA</td>
+                <td class="indo">B. INDONESIA</td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">08.45 - 09.20</td>
+                <td class="ipas">IPAS</td>
+                <td class="pjok">PJOK</td>
+                <td class="indo">B. INDONESIA</td>
+                <td class="pancasila">PEN. PANCASILA</td>
+                <td class="seni">SENI</td>
+            </tr>
+            <tr class="istirahat">
+                <td class="bg-jam-upacara">09.20 - 09.50</td>
+                <td colspan="5">ISTIRAHAT</td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">09.50 - 10.25</td>
+                <td class="pancasila">PEN. PANCASILA</td>
+                <td class="paibp">PAIBP</td>
+                <td class="mtk">MATEMATIKA</td>
+                <td class="pancasila">PEN. PANCASILA</td>
+                <td class="seni">SENI</td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">10.25 - 11.00</td>
+                <td class="pancasila">PEN. PANCASILA</td>
+                <td class="paibp">PAIBP</td>
+                <td class="mtk">MATEMATIKA</td>
+                <td class="ipas">IPAS</td>
+                <td class="empty"></td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">11.00 - 11.35</td>
+                <td class="pancasila">PEN. PANCASILA</td>
+                <td class="paibp">PAIBP</td>
+                <td class="mtk">MATEMATIKA</td>
+                <td class="ipas">IPAS</td>
+                <td class="empty"></td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">11.35 - 12.10</td>
+                <td class="inggris">B. INGGRIS</td>
+                <td class="paibp">PAIBP</td>
+                <td class="sunda">B. SUNDA</td>
+                <td class="seni">SENI</td>
+                <td class="empty"></td>
+            </tr>
+            <tr>
+                <td class="bg-jam-upacara">12.10 - 12.45</td>
+                <td class="inggris">B. INGGRIS</td>
+                <td class="empty"></td>
+                <td class="sunda">B. SUNDA</td>
+                <td class="seni">SENI</td>
+                <td class="empty"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer">
+        <b>Catatan :</b>
+        <b><i>- Jadwal ini sebagai contoh perhitungan Jumlah JP setiap mata pelajaran per minggu</b></i>
+        <b><i>- Silahkan Jadwal tersebut dapat disesuaikan dengan sekolah masing-masing</b></i>
+    </div>
+</div>
+</body>
+</html>

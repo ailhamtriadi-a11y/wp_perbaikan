@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Pendaftaran E-KTP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        .container {
+            background-color: #ffffff;
+            width: 550px; 
+            margin: 0 auto;
+            border: 1px solid #000;
+        }
+        .header {
+            background-color: #0000FF;
+            color: #000000; 
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        table {
+            width: 95%;
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 1em 0; 
+            font-size: 13px;
+            vertical-align: middle;
+            color: #000000;
+            white-space: nowrap; 
+        }
+        .label { width: 140px; }
+        
+        input[type="text"] {
+            border: 1px solid #000;
+            height: 18px; 
+            padding: 2px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            vertical-align: middle;
+        }
+
+        .titik-dua-pecah {
+            display: inline-block;
+            line-height: 12px;
+            vertical-align: bottom;
+            position: relative;
+            top: 2px;
+            margin-right: 2px;
+        }
+
+        .input-alamat {
+            width: 130px;
+            height: 35px !important;
+            vertical-align: top;
+        }
+
+        .dropdown-box {
+            height: 18px !important; 
+            background-color: #e0e0e0; 
+            border: 1px solid #999;
+            vertical-align: middle;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 11px;
+            cursor: pointer;
+            color: #000;
+        }
+
+        .btn {
+            height: 18px !important; 
+            background-color: #e0e0e0; 
+            border: 1px solid #999;
+            vertical-align: middle;
+            padding: 0 5px;
+            box-sizing: border-box;
+            font-size: 11px;
+            cursor: pointer;
+            color: #000;
+        }
+
+        input[type="checkbox"], input[type="radio"] {
+            width: 14px;
+            height: 14px;
+            accent-color: #e0e0e0;
+            filter: grayscale(1) contrast(0.5);
+            vertical-align: top;
+            margin: 0 2px 0 5px; 
+        }
+        
+        .box-kecil-no {
+            display: inline-block;
+            border: 1px solid #000;
+            width: 45px;
+            height: 18px;
+            margin-right: 5px;
+            background-color: #ffffff;
+            vertical-align: middle;
+        }
+
+        .pilihan-teks {
+            color: #000000;
+            font-size: 12px;
+            vertical-align: top;
+        }
+
+        .rapat-kiri {
+            margin-left: 0 !important;
+        }
+        .spasi-antar-elemen {
+            margin-right: 10px;
+        }
+
+        .footer-table {
+            width: 95%;
+            margin: 0 auto 20px auto;
+            border-collapse: collapse;
+        }
+        .footer-table td {
+            padding: 1em 0; 
+        }
+        .spacer { width: 143px; } 
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">FORMULIR PENDAFTARAN E-KTP</div>
+        
+        <table>
+            <tr>
+                <td class="label">Nomor Pendaftaran</td>
+                <td>: <div class="box-kecil-no"></div><div class="box-kecil-no"></div><div class="box-kecil-no"></div><div class="box-kecil-no"></div><div class="box-kecil-no"></div></td>
+            </tr>
+            <tr>
+                <td>Nama</td>
+                <td>: <input type="text" style="width: 130px;"></td> 
+            </tr>
+            <tr>
+                <td>Tempat, Tanggal lahir</td>
+                <td>: Tempat<input type="text" class="rapat-kiri spasi-antar-elemen" style="width: 70px;">Tanggal lahir<select class="dropdown-box rapat-kiri" style="width: 80px;"><option></option></select></td>
+            </tr>
+            <tr>
+                <td>Pekerjaan</td>
+                <td>: <input type="text" style="width: 130px;"></td> 
+            </tr>
+            <tr>
+                <td>Status Pernikahan</td>
+                <td><span class="titik-dua-pecah">:</span> 
+                    <input type="checkbox"> <span class="pilihan-teks">Menikah</span>
+                    <input type="checkbox"> <span class="pilihan-teks">Belum Menikah</span>
+                    <input type="checkbox"> <span class="pilihan-teks">Janda</span>
+                    <input type="checkbox"> <span class="pilihan-teks">Duda</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Alamat</td>
+                <td><span class="titik-dua-pecah">:</span> <input type="text" class="input-alamat"></td> 
+            </tr>
+            <tr>
+                <td>Agama</td>
+                <td>: <select class="dropdown-box" style="width: 60px; margin-left: 5px;"><option>Islam</option></select></td>
+            </tr>
+            <tr>
+                <td>Rt/Rw</td>
+                <td>: Rt<input type="text" class="rapat-kiri spasi-antar-elemen" style="width: 100px;">Rw<input type="text" class="rapat-kiri" style="width: 100px;"></td>
+            </tr>
+            <tr>
+                <td>Kelurahan</td>
+                <td>: <input type="text" style="width: 97px;"></td>
+            </tr>
+            <tr>
+                <td>Kecamatan</td>
+                <td>: <input type="text" style="width: 97px;"></td>
+            </tr>
+            <tr>
+                <td>Kabupaten</td>
+                <td>: <input type="text" style="width: 97px;"></td>
+            </tr>
+            <tr>
+                <td>Provinsi</td>
+                <td>: <input type="text" style="width: 97px;"></td>
+            </tr>
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td><span class="titik-dua-pecah">:</span> 
+                    <input type="radio" name="jk"> <span class="pilihan-teks">Pria</span>
+                    <input type="radio" name="jk"> <span class="pilihan-teks">Wanita</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Tanggal Pendaftaran</td>
+                <td>: Tanggal<input type="text" class="rapat-kiri spasi-antar-elemen" style="width: 80px;">Bulan<input type="text" class="rapat-kiri" style="width: 80px;"></td>
+            </tr>
+        </table>
+
+        <table class="footer-table">
+            <tr>
+                <td class="spacer"></td>
+                <td><button class="btn" style="width: 55px;">Daftar</button><button class="btn" style="width: 55px;">Cancel</button></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
